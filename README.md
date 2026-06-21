@@ -2,7 +2,7 @@
 
 An AI-powered expense tracking application built using **React Native (Expo)**. SpendSense helps users record daily expenses, monitor spending habits through interactive analytics, and receive personalized financial insights using **Google Gemini AI**.
 
-This project was developed as part of the **Android App Development Club Recruitment Task**.
+
 
 ---
 
